@@ -147,7 +147,7 @@
           Hunter Bryant
           <img src="images/IMG_1783.jpeg" alt="Photo of Hunter Bryant" />
         </h1>
-        <p class="role">Computer Science Student</p>
+        <p class="role">Computer Science Student · Software Developer</p>
         <p class="contact">
           <span>Pembroke, North Carolina</span
           ><a href="mailto:hrb021@bravemail.uncp.edu"
@@ -155,9 +155,9 @@
           ><a
             href="https://www.linkedin.com/in/hunter-bryant-73313642a/"
             target="_blank"
-            >Linkedin</a
+            >LinkedIn</a
           ><a href="https://github.com/Hunter-Ryan-Bryant" target="_blank"
-            >Portfolio</a
+            >GitHub</a
           >
         </p>
       </header>
@@ -167,86 +167,77 @@
           Computer Science student at the University of North Carolina at
           Pembroke seeking a software development internship. I build
           full-stack web apps, REST APIs and machine-learning projects in
-          Python and JavaScript, with automated tests and CI on every project.
+          Python and JavaScript, ship every project with automated tests and
+          CI, and use AI coding agents as part of a modern development
+          workflow.
         </p>
       </section>
       <section aria-labelledby="projects">
         <h2 id="projects">Projects</h2>
         <article class="entry">
           <div class="entry-heading">
-            <h3>
-              <a href="https://github.com/Hunter-Ryan-Bryant/motion-capture-denoiser" target="_blank"
-                >Motion Capture Denoiser</a
-              >
-            </h3>
+            <h3><a href="https://github.com/Hunter-Ryan-Bryant/motion-capture-denoiser" target="_blank">Motion Capture Denoiser</a></h3>
             <time>Python · PyTorch · NumPy</time>
           </div>
           <ul>
             <li>
-              Built a residual 1D CNN that removes jitter and spike noise from
-              motion-capture trajectories, cutting error 16% and velocity error
-              22% versus the best tuned classical filter.
+              Built a residual 1D CNN that removes jitter and spike noise from motion-capture trajectories, cutting error 16% and velocity error 22% versus the best tuned classical filter (median + Savitzky-Golay).
             </li>
             <li>
-              Designed a leak-free train/validation/test pipeline and a
-              31-test pytest suite; the model's lead grows to 42% under 3×
-              unseen noise.
+              Designed a leak-free train/validation/test pipeline and a 31-test pytest suite run in GitHub Actions; the model's lead grows to 42% under 3× unseen noise.
             </li>
           </ul>
         </article>
         <article class="entry">
           <div class="entry-heading">
-            <h3>
-              <a href="https://board-assesment.netlify.app/" target="_blank"
-                >Kanban Board</a
-              >
-            </h3>
+            <h3><a href="https://github.com/Hunter-Ryan-Bryant/Kanban-Board" target="_blank">Kanban Board</a></h3>
             <time>React · Supabase · PostgreSQL</time>
           </div>
           <ul>
             <li>
-              Deployed a full-stack task board with drag and drop, search and
-              filters, labels, team assignment, comments and an activity log.
+              Deployed a full-stack task board (<a href="https://board-assesment.netlify.app/" target="_blank">live demo</a>) with drag and drop, real-time sync across tabs and devices, labels, assignees, due dates, comments and an activity log.
             </li>
             <li>
-              Used Supabase anonymous auth so visitors can try the app
-              instantly without creating an account.
+              Secured per-user data with Postgres row-level security and anonymous guest sessions; added optimistic updates with rollback, keyboard accessibility and 42 Vitest tests in CI.
             </li>
           </ul>
         </article>
         <article class="entry">
           <div class="entry-heading">
-            <h3>
-              <a href="https://github.com/Hunter-Ryan-Bryant/Expense_tracker" target="_blank"
-                >Expense Tracker API</a
-              >
-            </h3>
+            <h3><a href="https://github.com/Hunter-Ryan-Bryant/Expense_tracker" target="_blank">Expense Tracker API</a></h3>
             <time>Python · FastAPI · SQLModel</time>
           </div>
           <ul>
             <li>
-              Built a REST API with full CRUD, filtering by category and date
-              range, sorting, pagination and Pydantic validation.
+              Built a REST API with full CRUD, filtering, sorting, pagination, spending summaries, CSV export and monthly category budgets.
             </li>
             <li>
-              Wrote pytest integration tests against an isolated in-memory
-              database, run automatically with GitHub Actions.
+              Wrote 72 pytest integration tests against an isolated in-memory database, run on every push with GitHub Actions.
             </li>
           </ul>
         </article>
         <article class="entry">
           <div class="entry-heading">
-            <h3>
-              <a href="https://github.com/Hunter-Ryan-Bryant/file-automator" target="_blank"
-                >File Automator</a
-              >
-            </h3>
+            <h3><a href="https://github.com/Hunter-Ryan-Bryant/file-automator" target="_blank">File Automator</a></h3>
             <time>Python · pytest</time>
           </div>
           <ul>
             <li>
-              Wrote a command-line tool that sorts folders by file type with
-              collision-safe renaming, a dry-run mode and an audit log.
+              Wrote a command-line tool that sorts folders by file type, with collision-safe renaming, dry-run, recursive and watch modes, multi-step undo and an audit log; covered by 49 tests.
+            </li>
+          </ul>
+        </article>
+        <article class="entry">
+          <div class="entry-heading">
+            <h3><a href="https://github.com/Hunter-Ryan-Bryant/WNBA-Stat-Tracker" target="_blank">WNBA Stats</a></h3>
+            <time>Built with Claude (AI coding agent)</time>
+          </div>
+          <ul>
+            <li>
+              My first AI-built project: the code was authored by Claude, Anthropic&#39;s AI coding agent, under my direction, as an experiment in building production-grade software with AI.
+            </li>
+            <li>
+              Full-stack WNBA statistics site (2022–2026, <a href="https://wnba-stats-web.onrender.com" target="_blank">live site</a>) with leaderboards, player profiles, standings and player comparisons; Java/Spring Boot API, React/TypeScript frontend, PostgreSQL, Docker, deployed on Render with 170+ automated tests in CI.
             </li>
           </ul>
         </article>
@@ -255,38 +246,13 @@
         <h2 id="experience">Experience</h2>
         <article class="entry">
           <div class="entry-heading">
-            <h3>Barista · Starbucks</h3>
+            <h3>Barista &amp; Certified Barista Trainer · Starbucks</h3>
             <time>September 2024 – Present</time>
           </div>
           <p class="subheading">Dillon, South Carolina</p>
           <ul>
             <li>
-              Became a barista trainer to onboard and mentor new employees
-              through 6-week training modules.
-            </li>
-          </ul>
-        </article>
-        <article class="entry">
-          <div class="entry-heading">
-            <h3>Team Member · Dunkin</h3>
-            <time>March 2024 – September 2024</time>
-          </div>
-          <p class="subheading">Laurinburg, North Carolina</p>
-        </article>
-        <article class="entry">
-          <div class="entry-heading">
-            <h3>Night Manager · Planet Fitness</h3>
-            <time>May 2023 – December 2023</time>
-          </div>
-          <p class="subheading">Lumberton, North Carolina</p>
-          <ul>
-            <li>
-              Solo-managed 12-hour overnight facility operations, handling
-              member inquiries, account issues, and facility security.
-            </li>
-            <li>
-              Maintained facility cleanliness, equipment sanitation, and
-              detailed daily operational logs.
+              Promoted to barista trainer; onboard and mentor new employees through 6-week training modules.
             </li>
           </ul>
         </article>
@@ -298,11 +264,28 @@
           <p class="subheading">Pembroke, North Carolina</p>
           <ul>
             <li>
-              Refereed intramural games in fast-paced environments, making
-              real-time calls and coordinating with officiating crews to ensure
-              fair play and participant safety.
+              Make real-time calls in fast-paced games and coordinate with officiating crews to ensure fair play and participant safety.
             </li>
           </ul>
+        </article>
+        <article class="entry">
+          <div class="entry-heading">
+            <h3>Night Manager · Planet Fitness</h3>
+            <time>May 2023 – December 2023</time>
+          </div>
+          <p class="subheading">Lumberton, North Carolina</p>
+          <ul>
+            <li>
+              Solo-managed 12-hour overnight operations: member inquiries, account issues, facility security and detailed daily operational logs.
+            </li>
+          </ul>
+        </article>
+        <article class="entry">
+          <div class="entry-heading">
+            <h3>Team Member · Dunkin'</h3>
+            <time>March 2024 – September 2024</time>
+          </div>
+          <p class="subheading">Laurinburg, North Carolina</p>
         </article>
       </section>
       <section aria-labelledby="education">
@@ -312,9 +295,7 @@
             <h3>B.S. Computer Science</h3>
             <time>Expected May 2028</time>
           </div>
-          <p class="subheading">
-            University of North Carolina at Pembroke · Pembroke, North Carolina
-          </p>
+          <p class="subheading">University of North Carolina at Pembroke · Pembroke, North Carolina</p>
         </article>
       </section>
       <section aria-labelledby="skills">
@@ -325,7 +306,15 @@
         </p>
         <p>
           <strong>Frameworks &amp; tools:</strong> FastAPI, React, PyTorch,
-          NumPy, SQLModel, Supabase, pytest, Git, GitHub Actions
+          NumPy, SQLModel, Supabase, PostgreSQL, SQLite, Vite
+        </p>
+        <p>
+          <strong>Testing &amp; DevOps:</strong> pytest, Vitest, Git, GitHub
+          Actions, Netlify
+        </p>
+        <p>
+          <strong>AI-assisted development:</strong> Claude (directing an AI
+          coding agent to plan, build and test a full-stack app)
         </p>
       </section>
     </main>
